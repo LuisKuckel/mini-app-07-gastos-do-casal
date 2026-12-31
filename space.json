@@ -1,0 +1,8 @@
+{
+  "description": "Complete couple expenses mini app demo with shared budget, categories, split settlement, bills and savings goals.",
+  "entry": "client/dist/index.html",
+  "name": "Demo Gastos do Casal",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "demo-gastos-do-casal"
+}
